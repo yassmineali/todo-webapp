@@ -1,0 +1,83 @@
+/* Global */
+body {
+    font-family: "Segoe UI", sans-serif;
+    background: linear-gradient(135deg, #ece9e6, #ffffff);
+    margin: 0;
+    padding: 0;
+}
+
+/* Centered Card */
+.card {
+    max-width: 550px;
+    margin: 80px auto;
+    padding: 30px;
+    background: #ffffff;
+    border-radius: 16px;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.15);
+}
+
+/* Title */
+h2 {
+    text-align: center;
+    color: #222;
+    margin-bottom: 25px;
+}
+
+/* Inputs */
+input[type="text"],
+input[type="password"] {
+    width: 95%;
+    padding: 12px;
+    margin-bottom: 15px;
+    border: 1px solid #bbb;
+    border-radius: 10px;
+    font-size: 15px;
+    background: #fafafa;
+}
+
+/* Actions (buttons / links) */
+button, .btn {
+    width: 100%;
+    padding: 12px;
+    background: #0078ff;
+    border: none;
+    border-radius: 10px;
+    color: white;
+    font-size: 16px;
+    cursor: pointer;
+    display: block;
+    text-align: center;
+    margin-top: 10px;
+}
+
+button:hover, .btn:hover {
+    background: #005fcc;
+}
+
+/* Links */
+a {
+    color: #0078ff;
+    text-decoration: none;
+    font-weight: 500;
+}
+
+a:hover {
+    text-decoration: underline;
+}
+
+/* Messages */
+.success {
+    background: #d1f1d1;
+    color: #225522;
+    padding: 12px;
+    border-radius: 8px;
+    margin-bottom: 15px;
+}
+
+.error {
+    background: #ffd6d6;
+    color: #992222;
+    padding: 12px;
+    border-radius: 8px;
+    margin-bottom: 15px;
+}
